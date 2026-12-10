@@ -1,6 +1,28 @@
 {
   "name": "emoji-permanent",
   "version": "0.1.0",
+  "description": "Static browser tool that stores your text, emoji included, in a SHA-256 hashed JSON record and measures it against Solana's 4,096-byte transaction v1 limit. It does not build emoji mosaics or write to the chain. Runs locally.",
+  "keywords": [
+    "emoji",
+    "utf-8",
+    "sha256",
+    "sha256",
+    "web-crypto",
+    "solana",
+    "transaction-v1",
+    "wallet-standard",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/emoji-permanent/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/emoji-permanent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/emoji-permanent/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

@@ -2,7 +2,7 @@
   "slug": "emoji-permanent",
   "name": "Emoji Permanent",
   "kind": "art",
-  "description": "Build tiny emoji mosaics that fit comfortably inside Solana transaction history.",
+  "description": "Static browser tool that stores your text, emoji included, in a SHA-256 hashed JSON record and measures it against Solana's 4,096-byte transaction v1 limit. It does not build emoji mosaics or write to the chain. Runs locally.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

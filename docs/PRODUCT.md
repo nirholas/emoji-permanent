@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Build tiny emoji mosaics that fit comfortably inside Solana transaction history.
+Store your text (emoji included) in a hashed JSON record and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not build mosaics or render anything.
 
 ## User flow
 
